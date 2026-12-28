@@ -1,34 +1,17 @@
-# Mysa - Creative Collaboration Workspace
+# Mysa
 
-**A frontend prototype for a workspace that connects creative direction, feedback, decisions, design versions, and final approval.**
+A creative collaboration workspace for designers and their clients.
+Keep the idea, the work and the decisions connected.
 
-## Live Demo
+## Status
+Rebuild in progress: React + TypeScript (Vite), with Supabase and Netlify to come.
 
-Explore Mysa [(https://mysa-workspace.netlify.app)]
+- `src/marketing/` — the landing page, as React components (same markup, copy and classes as the original).
+- `src/styles/baseline.css` — the original stylesheet, unchanged.
+- `src/demo/` — the account-free demo workspace at `/demo` (saved in this browser only).
+- `public/legacy/` — the original HTML/CSS/JS prototype, unchanged, served at `/legacy/` for side-by-side comparison. It will be removed once the React demo is confirmed.
 
-## About the Project
-Mysa explores how designers and clients can keep feedback, revision decisions, and approval connected throughout a creative project.
-
-## Features
-- Project workspace and creative direction
-- Design version navigation
-- Version-specific feedback
-- Decision tracking and agreement
-- Review and approval workflow
-- Responsive desktop and mobile layouts
-- Local browser persistence using `localStorage`
-
-## Built With
-- HTML
-- CSS
-- Vanilla JavaScript
-- `localStorage`
-
-## Current Scope
-This is a frontend prototype. It does not yet include shared accounts, authentication, server-side storage, real-time collaboration, or actual design-file editing.
-
-## Future Development
-Planned exploration includes product research, competitive analysis, shared project data, user accounts, and designer-client collaboration.
-
-## Project Status
-V1 — Frontend prototype completed and tested on desktop and mobile.
+## Run it
+    npm install
+    npm run dev      # http://localhost:5173
+    npm run build    # production build into dist/
